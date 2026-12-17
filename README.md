@@ -1,5 +1,5 @@
 # Virtual Mouse — Kontrol Kursor & Menggambar Berbasis Gerakan Tangan
-
+https://github.com/user-attachments/assets/ef32d3db-9ce3-4cbc-88a0-f062b28ce73e
 **Virtual Mouse** adalah aplikasi *computer vision* berbasis Python dan MediaPipe yang memungkinkan pengguna menggerakkan kursor mouse serta menggambar di layar komputer tanpa menyentuh perangkat keras fisik. 
 
 Proyek ini dirancang khusus sebagai **media terapi motorik halus dan ekspresi visual bagi anak-anak dengan spektrum autisme (ASD)**, menggunakan gestur tangan alami yang sederhana (tangan terbuka untuk mengarahkan mouse, tangan mengepal untuk menggambar).
